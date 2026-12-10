@@ -20,6 +20,8 @@ Entra a `http://localhost:4200` y usa los botones **Superadmin**, **Dueño** o *
 | `demo` | `demo1234` | Dueño del minimarket: todos los módulos |
 | `cajerodemo` | `demo1234` | Cajero: ventas, caja, delivery y reportes |
 
+Los botones y las cuentas demo son solo para la instalación local: no aparecen en el sitio publicado.
+
 ## Funcionalidades
 
 **Punto de venta**
@@ -45,6 +47,7 @@ Entra a `http://localhost:4200` y usa los botones **Superadmin**, **Dueño** o *
 
 **Reportes y administración**
 - Reportes de ventas y almacenes.
+- Precarga de pantallas en segundo plano para navegar sin esperas.
 - Notificaciones (stock bajo, por vencer, suscripciones) con campana en el encabezado.
 - Perfil de usuario y menú de sesión.
 
