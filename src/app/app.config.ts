@@ -1,5 +1,5 @@
 import { ApplicationConfig, provideZoneChangeDetection } from '@angular/core';
-import { provideRouter } from '@angular/router';
+import { provideRouter, withPreloading, PreloadAllModules } from '@angular/router';
 import { provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 
 import { routes } from './app.routes';
@@ -13,6 +13,7 @@ export const appConfig: ApplicationConfig = {
 
     ...authInterceptorProviders,
     provideZoneChangeDetection({ eventCoalescing: true }),
-    provideRouter(routes)
+    // descarga las demas pantallas en segundo plano para que abrirlas sea inmediato
+    provideRouter(routes, withPreloading(PreloadAllModules))
   ]
 };

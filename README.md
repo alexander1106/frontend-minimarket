@@ -4,6 +4,22 @@ Aplicación web para administrar **minimarkets y bodegas** en Perú: punto de ve
 
 Hecho con **Angular 19** (componentes standalone) y consume una API REST en Spring Boot.
 
+## Demo en local
+
+Levanta primero el backend ([api-minimarket](https://github.com/alexander1106/api-minimarket), con MySQL encendido) y luego:
+
+```bash
+npm install && npm start
+```
+
+Entra a `http://localhost:4200` y usa los botones **Superadmin**, **Dueño** o **Cajero** del login, o:
+
+| Usuario | Clave | Qué ve |
+|---|---|---|
+| `superdemo` | `demo1234` | Superadministrador: empresas, planes y suscripciones |
+| `demo` | `demo1234` | Dueño del minimarket: todos los módulos |
+| `cajerodemo` | `demo1234` | Cajero: ventas, caja, delivery y reportes |
+
 ## Funcionalidades
 
 **Punto de venta**

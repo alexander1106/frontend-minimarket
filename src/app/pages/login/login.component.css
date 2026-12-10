@@ -169,3 +169,8 @@ form > label {
 
 .btn-login:disabled { opacity: .8; cursor: wait; }
 .lento { margin: 10px 0 0; text-align: center; font-size: 13px; color: #92400e; }
+
+.demo { margin-top: 18px; padding: 12px; border: 1px dashed #10b981; border-radius: 10px; font-size: 12px; color: #374151; }
+.demo > div { display: flex; gap: 10px; margin-top: 8px; }
+.demo button { flex: 1; padding: 8px; border: 1px solid #10b981; border-radius: 8px; background: #ecfdf5; color: #047857; font-weight: 700; cursor: pointer; }
+.demo button:disabled { opacity: .6; cursor: wait; }

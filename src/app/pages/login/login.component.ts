@@ -36,6 +36,8 @@ throw new Error('Method not implemented.');
   };
   hide: boolean = true;
   mensajeError: string = '';
+  // los accesos demo solo existen en la instalacion local (el backend los crea con APP_SEED_DEMO=true)
+  readonly mostrarDemo = ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
   remember = true;
   cargando = false;
@@ -115,6 +117,12 @@ throw new Error('Method not implemented.');
   prevSlide() {
     this.currentInfoSlide = (this.currentInfoSlide - 1 + this.slides.length) % this.slides.length;
   }
+
+entrarComoDemo(username: string) {
+  this.loginData = { username, password: 'demo1234' };
+  this.remember = false;
+  this.formSubmit();
+}
 
 formSubmit() {
   if (this.loginData.username.trim() === '' || this.loginData.username.trim() == null) {

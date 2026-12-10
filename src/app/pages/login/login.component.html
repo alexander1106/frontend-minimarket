@@ -69,6 +69,15 @@
         <p class="lento" *ngIf="servidorLento">El servidor está despertando, puede tardar hasta un minuto la primera vez.</p>
       </form>
 
+      <div class="demo" *ngIf="mostrarDemo">
+        <span>Probar con datos de demostración</span>
+        <div>
+          <button type="button" (click)="entrarComoDemo('superdemo')" [disabled]="cargando"><i class="fa-solid fa-user-shield"></i> Superadmin</button>
+          <button type="button" (click)="entrarComoDemo('demo')" [disabled]="cargando"><i class="fa-solid fa-store"></i> Dueño</button>
+          <button type="button" (click)="entrarComoDemo('cajerodemo')" [disabled]="cargando"><i class="fa-solid fa-cash-register"></i> Cajero</button>
+        </div>
+      </div>
+
       <p class="register">¿Aún no tienes cuenta? <a href="javascript:void(0)" (click)="registroNoDisponible()">Registra tu minimarket gratis</a></p>
     </div>
   </div>
