@@ -20,7 +20,7 @@ Entra a `http://localhost:4200` y usa los botones **Superadmin**, **Dueño** o *
 | `demo` | `demo1234` | Dueño del minimarket: todos los módulos |
 | `cajerodemo` | `demo1234` | Cajero: ventas, caja, delivery y reportes |
 
-Los botones y las cuentas demo son solo para la instalación local: no aparecen en el sitio publicado.
+Los botones también aparecen en el sitio publicado, si el backend se despliega con `APP_SEED_CUENTAS_DEMO=true`.
 
 ## Funcionalidades
 

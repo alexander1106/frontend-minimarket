@@ -36,8 +36,6 @@ throw new Error('Method not implemented.');
   };
   hide: boolean = true;
   mensajeError: string = '';
-  // los accesos demo solo existen en la instalacion local (el backend los crea con APP_SEED_DEMO=true)
-  readonly mostrarDemo = ['localhost', '127.0.0.1'].includes(window.location.hostname);
 
   remember = true;
   cargando = false;
